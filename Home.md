@@ -25,7 +25,7 @@ Program Studying: Bachelor of Computer Science
 The title of the game is: **Valorant**
 
 Valorant
-[[/images/]]
+[[/images/valorant.jpg]]
 
 Valorant is a team-based tactical shooter and first-person shooter set in the near future.
 Players play as one of a set of agents, characters designed based on several countries and cultures around the world.
