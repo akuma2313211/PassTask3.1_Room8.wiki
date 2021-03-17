@@ -22,7 +22,7 @@ Program Studying: Bachelor of Computer Science
 Student ID: 102765602  
 Program Studying: Bachelor of Computer Science
 
-The title of the game is: **Valorant**
+The game that we choose is: **Valorant**
 
 **Valorant**
 [[/images/valorant.jpg]]
