@@ -24,7 +24,7 @@ Program Studying: Bachelor of Computer Science
 
 The title of the game is: **Valorant**
 
-Valorant
+**Valorant**
 [[/images/valorant.jpg]]
 
 Valorant is a team-based tactical shooter and first-person shooter set in the near future.
@@ -33,5 +33,6 @@ The microsoft windows are their target platform.
 The visual style of this game is based on the anime style. It looks very simple and not will complex.
 For audio style,It has sound direction in the games, you can know the enemy's location through hear their footsteps.
 
-Valorant Screen Flow  
-[[/images/valorantscreenflow.png]]
+**Valorant Screen Flow**  
+Below show the Valorant screen flow.   
+[[/images/valorantscreenflow.png]]  
