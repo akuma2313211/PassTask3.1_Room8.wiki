@@ -25,9 +25,8 @@ Program Studying: Bachelor of Computer Science
 Student ID: 102765602  
 Program Studying: Bachelor of Computer Science
 
-### The game that we choose is: **Valorant**
+## The game that we choose is: **Valorant**
 
-**Valorant**
 [[/images/valorant.jpg]]
 
 Valorant is a team-based tactical shooter and first-person shooter set in the near future.
