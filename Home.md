@@ -36,3 +36,21 @@ For audio style,It has sound direction in the games, you can know the enemy's lo
 **Valorant Screen Flow**  
 Below show the Valorant screen flow.   
 [[/images/valorantscreenflow.png]]  
+
+
+**Assets**
+1. Stream Overlay
+   *  Stream Overlay is used to help all the streamers, when they are ready to show off their clutch plays, there is a right tools to back you up.
+
+2. Logo
+   *  With a new game comes, logo is a must to represent a game.
+
+3. First Look Screengrabs
+   *  With a first look screengrabs, clients can feel realistic during the gameplay. Clients can view the other agents in Valorant clearly too due to 
+      first look screengrabs.
+
+4. Character Art
+   *  Character Art shows the unique characteristics of each agents. From Character Art to the general branding guidelines for VALORANT.
+
+5. Concept Art
+   *  Concept Art shows the animation and sounds of each agents when they are using their own skills and ultimate.
