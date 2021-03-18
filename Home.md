@@ -22,8 +22,10 @@ Student ID: 102765877
 Program Studying: Bachelor of Computer Science
 
 ### 4. Tin Thu Rain
+[[https://github.com/akuma2313211/PassTask3.1_Room8/blob/main/image/102765602.jpg| height=60px]]<br>
 Student ID: 102765602  
 Program Studying: Bachelor of Computer Science
+
 
 ## The game that we choose is: **Valorant**
 
@@ -88,7 +90,6 @@ Below show the Valorant screen flow.
 ![](https://github.com/akuma2313211/PassTask3.1_Room8/blob/main/image/PT3-WinTheGameByKillingAllTheEnemy.jpg)
 
 For winning the game by killing all the opponent team members
-
 
 ## **For losing the game**
 1. The whole team of the player got killed by opponent team.
