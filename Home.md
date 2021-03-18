@@ -6,7 +6,8 @@ Our team members:
 * Clarence Yii Zhu Hao
 * Tin Thu Rain
 
-### 1. Lu Si Wei
+### 1. Lu Si Wei  
+[[/images/Lu Si Wei.jpg| height=30px]]  
 Student ID: 102765796  
 Program Studying: Bachelor of Computer Science
 
