@@ -53,4 +53,5 @@ Below show the Valorant screen flow.
    *  Character Art shows the unique characteristics of each agents. From Character Art to the general branding guidelines for VALORANT.
 
 5. Concept Art
-   *  Concept Art shows the animation and sounds of each agents when they are using their own skills and ultimate.
+   *  Concept Art shows the animation and sounds of each agents when they are using their own skills and ultimate. For artists and cosplayers, they have 
+      the rights to cosplay it too.
