@@ -12,7 +12,7 @@ Student ID: 102765796
 Program Studying: Bachelor of Computer Science
 
 ### 2. Simon Wong Kiung Fu
-[[/images/Lu Si Wei.jpg| height=30px]] 
+[[/images/Lu Si Wei.jpg| height=30px]]<br>
 Student ID: 102765738  
 Program Studying: Bachelor of Computer Science
 
