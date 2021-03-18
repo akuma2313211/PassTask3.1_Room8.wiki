@@ -37,7 +37,35 @@ For audio style,It has sound direction in the games, you can know the enemy's lo
 **Valorant Screen Flow**  
 Below show the Valorant screen flow.   
 [[/images/valorantscreenflow.png]]  
+<br><br>
 
+[[/images/reyna.png| height = 600px]]  
+**Reyna** is duelist which are self-sufficient fraggers who their team expects, through abilities and skills, to get high frags and seek out engagements first.
+<br><br>
+
+[[/images/sage.png| height = 600px]]  
+**Sage** is sentinel which are defensive experts who can lock down areas and watch flanks, both on attacker and defender rounds.
+<br><br>
+
+[[/images/skye.png| height = 600px]]  
+**Skye** is initiator which are setting up their team to enter contested ground and push defenders away.
+<br><br>
+
+[[/images/sova.png| height = 600px]]  
+**Sova** is initiator which are setting up their team to enter contested ground and push defenders away.
+<br><br>
+
+[[/images/viper.png| height = 600px]]  
+**Viper** is controller which are expects in slicing up dangerous territory to set their team up for success.
+<br><br>
+
+[[/images/yoru.png| height = 600px]]  
+**Yoru** is duelist which are self-sufficient fraggers who their team expects, through abilities and skills, to get high frags and seek out engagements first.
+<br><br>
+
+[[/images/breach.png| height = 600px]]  
+**Breach** is initiator which are setting up their team to enter contested ground and push defenders away.
+<br><br>
 
 **Assets**
 1. Stream Overlay
