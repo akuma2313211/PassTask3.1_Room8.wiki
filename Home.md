@@ -97,7 +97,7 @@ For winning the game by killing all the opponent team members
 1. The player could not be able to plan the boom/spike in time.
 1. The player could not be able to defuse the boom in time.
 
-![](https://github.com/akuma2313211/PassTask3.1_Room8/blob/main/image/PT3-LostTheGameForBeingByTheEnemy.png)
+![](https://github.com/akuma2313211/PassTask3.1_Room8/blob/main/image/PT3-LostTheGameForBeingKilledByTheEnemy.png)
 
 For losing the game for being killed by opponent team members
 
