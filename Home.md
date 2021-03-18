@@ -1,4 +1,4 @@
-Welcome to the Valorant wiki!
+# Welcome to the Valorant wiki!
 
 Our team members:
 * Lu Si Wei 
@@ -25,7 +25,7 @@ Program Studying: Bachelor of Computer Science
 Student ID: 102765602  
 Program Studying: Bachelor of Computer Science
 
-The game that we choose is: **Valorant**
+### The game that we choose is: **Valorant**
 
 **Valorant**
 [[/images/valorant.jpg]]
