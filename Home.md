@@ -1,6 +1,6 @@
 # Welcome to the Valorant wiki!
 
-Our team members:
+## Our team members:
 * Lu Si Wei 
 * Simon Wong Kiung Fu
 * Clarence Yii Zhu Hao
@@ -35,12 +35,12 @@ The microsoft windows are their target platform.
 The visual style of this game is based on the anime style. It looks very simple and not will complex.
 For audio style,It has sound direction in the games, you can know the enemy's location through hear their footsteps.
 
-**Valorant Screen Flow**  
+## **Valorant Screen Flow**  
 Below show the Valorant screen flow.   
 [[/images/valorantscreenflow.png]]  
 <br><br>
 
-**Valorant User Interface**  
+## **Valorant User Interface**  
 [[/images/main page.PNG]]  
 * At top, it shows **MISSIONS**, **HOME**, **BATTLEPASS**, **AGENTS**, **PLAY**, **CAREER**, **COLLECTION**, **STORE**, **VALORANT POINTS** and **RADIANITE POINTS** on the menu bar.  
 * At right side, it shows the friend list who are online or offline. Users also can add or search friends at this side.  
@@ -79,7 +79,7 @@ Below show the Valorant screen flow.
 * In **VALORANT POINTS** and **RADIANITE POINTS**, user can top up at this page to get valorant points and radianite points to buy skins and unlock skins effect.
 <br>
 
-**Assets**
+## **Assets**
 1. Stream Overlay
    *  Stream Overlay is used to help all the streamers, when they are ready to show off their clutch plays, there is a right tools to back you up.
 
