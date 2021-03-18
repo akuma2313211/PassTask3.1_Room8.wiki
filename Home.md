@@ -87,7 +87,7 @@ Below show the Valorant screen flow.
 1. The player can defuse the boom or spike.
 1. The player can take time as long as possible till the spike/ boom to explode. 
 
-![](https://github.com/akuma2313211/PassTask3.1_Room8/blob/main/image/PT3-WinTheGameByKillingAllTheEnemy.jpg)
+![](https://github.com/akuma2313211/PassTask3.1_Room8/blob/main/image/PT3-WinTheGameByKillingAllTheEnemy.png)
 
 For winning the game by killing all the opponent team members
 
@@ -97,7 +97,7 @@ For winning the game by killing all the opponent team members
 1. The player could not be able to plan the boom/spike in time.
 1. The player could not be able to defuse the boom in time.
 
-![](https://github.com/akuma2313211/PassTask3.1_Room8/blob/main/image/PT3-LostTheGameForBeingByTheEnemy.jpg)
+![](https://github.com/akuma2313211/PassTask3.1_Room8/blob/main/image/PT3-LostTheGameForBeingByTheEnemy.png)
 
 For losing the game for being killed by opponent team members
 
