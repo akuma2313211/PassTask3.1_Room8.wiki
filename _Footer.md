@@ -1,6 +1,6 @@
 # **Gameplay** (**Mechanics or rules of Valorant**)
 ## **For winning the game**
-1. The player has to kill his/her opponents for Enemy team	
+1. The player has to kill his/her opponents from Enemy team	
 1. The player can defuse the boom or spike.
 1. The player can take time as long as possible till the spike/ boom to explode. 
 
